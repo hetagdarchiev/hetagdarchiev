@@ -1,8 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="114" height="36" viewBox="0 0 114 36" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="42" viewBox="0 0 124 42" role="img">
   <title>Portfolio</title>
-  <rect x=".5" y=".5" width="113" height="35" rx="9" stroke="#34475c" fill="#131e2c"/>
-  <g transform="translate(16 9) scale(.75)" fill="none" stroke="#a5d9fa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="80%">
+      <stop offset="0.00" stop-color="#702bb4"/>
+      <stop offset="0.50" stop-color="#4a257f"/>
+      <stop offset="1.00" stop-color="#221637"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="100%" y2="75%">
+      <stop offset="0.00" stop-color="#ffdbff"/>
+      <stop offset="0.33" stop-color="#aa68ff"/>
+      <stop offset="0.67" stop-color="#4a257f"/>
+      <stop offset="1.00" stop-color="#aa68ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="21%" cy="48%" r="62%">
+      <stop offset="0" stop-color="#ffdbff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#ffdbff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".6" y=".6" width="122.8" height="40.8" rx="12" fill="url(#sky)" stroke="url(#rim)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="122" height="40" rx="11.5" fill="url(#glow)"/>
+  <g fill="#ffdbff">
+    <path d="M111.5 5.2q.4 3.8 3.5 4-3.1.2-3.5 4-.4-3.8-3.5-4 3.1-.2 3.5-4Z" opacity=".9"/>
+    <circle cx="105.5" cy="6" r=".75" opacity=".72"/>
+    <circle cx="117" cy="15" r=".65" opacity=".68"/>
+    <circle cx="11" cy="32" r=".85" opacity=".64"/>
   </g>
-  <text x="41" y="22.8" fill="#eff5fc" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">Portfolio</text>
+  <g transform="translate(18 10) scale(.91667)" fill="none" stroke="#ffdbff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="12" cy="12" r="9.5" fill="#30195b" fill-opacity=".26"/>
+    <path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/>
+  </g>
+  <text x="48" y="26" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14">Portfolio</text>
 </svg>

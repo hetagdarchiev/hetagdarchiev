@@ -14,24 +14,17 @@
   <img src="./assets/frontend.svg" alt="React, Next.js, Figma">
 </p>
 
-### Selected projects
+<h3 align="center">
+  <img src="./assets/dawn.svg" alt="" align="middle">
+  Selected projects
+  <img src="./assets/dusk.svg" alt="" align="middle">
+</h3>
 
-<p>
-  <a href="https://github.com/Comuniway/comuniway"><img align="left" src="./assets/comuniway.svg" alt="" width="48"><strong>Comuniway</strong></a> &nbsp; <sub>Go · Next.js</sub><br>
-  A community forum with Markdown posts and built-in activity analytics.
+<p align="center">
+  <a href="https://github.com/Comuniway/comuniway"><img src="./assets/comuniway.webp" width="264" alt="Comuniway — A community forum with Markdown posts and activity analytics. Go, Next.js, PostgreSQL."></a>&nbsp;
+  <a href="https://github.com/hetagdarchiev/AltLang"><img src="./assets/altlang.webp" width="264" alt="AltLang — Pin a keyboard layout to one Windows app and switch in others. C#, .NET, WPF."></a>&nbsp;
+  <a href="https://github.com/hetagdarchiev/HelpEnd"><img src="./assets/helpend.webp" width="264" alt="HelpEnd — Preview gradients and shadows, then copy the CSS into your app. React, Sass, Vite."></a>
 </p>
-
-<p>
-  <a href="https://github.com/hetagdarchiev/AltLang"><img align="left" src="./assets/altlang.svg" alt="" width="48"><strong>AltLang</strong></a> &nbsp; <sub>C# · WPF</sub><br>
-  Pin a keyboard layout to one Windows app and switch freely in the rest.
-</p>
-
-<p>
-  <a href="https://github.com/hetagdarchiev/HelpEnd"><img align="left" src="./assets/helpend.svg" alt="" width="48"><strong>HelpEnd</strong></a> &nbsp; <sub>React · Sass</sub><br>
-  Preview shadows and gradients, then copy the CSS into your project.
-</p>
-
-<br>
 
 <p align="center">
   <a href="https://khetagdarchiev.vercel.app/"><img src="./assets/portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://t.me/Mohatma"><img src="./assets/telegram.svg" alt="Telegram"></a>
