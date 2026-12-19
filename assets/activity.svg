@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="126" height="36" viewBox="0 0 84 24" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="34" viewBox="0 0 120 34" role="img">
   <title>Activity</title>
-  <path fill="#494057" d="M6 0H78v2h3v2h3v16h-3v2h-3v2H6v-2H3v-2H0V4h3V2h3Z"/>
-  <g transform="translate(1 1) scale(1)"><path fill="#211d31" d="M6 0H76v2h3v2h3v14h-3v2h-3v2H6v-2H3v-2H0V4h3V2h3Z"/></g>
-  <g fill-rule="evenodd"><g transform="translate(10 5) scale(1)"><path fill="#a4d6b3" d="M0 7h3V4h1V1h2v4h1v4h1V7h1V5h2v2h3v2h-4V8H9v3H8v2H6v-3H5V7H4v2H0Z"/></g></g>
-  <g transform="translate(28 7) scale(1)"><path fill="#f1e4dc" d="M2 0h3v1h-3ZM1 1h2v1h-2ZM4 1h2v1h-2ZM0 2h2v1h-2ZM5 2h2v1h-2ZM0 3h2v1h-2ZM5 3h2v1h-2ZM0 4h7v1h-7ZM0 5h2v1h-2ZM5 5h2v1h-2ZM0 6h2v1h-2ZM5 6h2v1h-2ZM0 7h2v1h-2ZM5 7h2v1h-2ZM0 8h2v1h-2ZM5 8h2v1h-2ZM9 3h4v1h-4ZM8 4h2v1h-2ZM12 4h2v1h-2ZM8 5h2v1h-2ZM8 6h2v1h-2ZM8 7h2v1h-2ZM12 7h2v1h-2ZM9 8h4v1h-4ZM16 1h2v1h-2ZM16 2h2v1h-2ZM15 3h5v1h-5ZM16 4h2v1h-2ZM16 5h2v1h-2ZM16 6h2v1h-2ZM16 7h2v1h-2ZM17 8h3v1h-3ZM21 1h2v1h-2ZM21 3h2v1h-2ZM21 4h2v1h-2ZM21 5h2v1h-2ZM21 6h2v1h-2ZM21 7h2v1h-2ZM21 8h2v1h-2ZM24 3h2v1h-2ZM28 3h2v1h-2ZM24 4h2v1h-2ZM28 4h2v1h-2ZM24 5h2v1h-2ZM28 5h2v1h-2ZM24 6h2v1h-2ZM28 6h2v1h-2ZM25 7h4v1h-4ZM26 8h2v1h-2ZM31 1h2v1h-2ZM31 3h2v1h-2ZM31 4h2v1h-2ZM31 5h2v1h-2ZM31 6h2v1h-2ZM31 7h2v1h-2ZM31 8h2v1h-2ZM35 1h2v1h-2ZM35 2h2v1h-2ZM34 3h5v1h-5ZM35 4h2v1h-2ZM35 5h2v1h-2ZM35 6h2v1h-2ZM35 7h2v1h-2ZM36 8h3v1h-3ZM40 3h2v1h-2ZM44 3h2v1h-2ZM40 4h2v1h-2ZM44 4h2v1h-2ZM40 5h2v1h-2ZM44 5h2v1h-2ZM40 6h2v1h-2ZM44 6h2v1h-2ZM40 7h2v1h-2ZM44 7h2v1h-2ZM41 8h5v1h-5ZM44 9h2v1h-2ZM41 10h4v1h-4Z"/></g>
+  <style>
+    text {font: 500 16px Arial, 'Liberation Sans', sans-serif; fill:#34281f}
+    g {stroke:#a74b29}
+    @media(prefers-color-scheme: dark) {
+      text {fill:#f4e3cf}
+      g {stroke:#e69971}
+    }
+  </style>
+  <g fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" transform="translate(18 6.7) scale(.86)"><path d="M2 12h5l3.25-8 4 16 3-8H22"/></g>
+  <text x="46" y="22.5">Activity</text>
 </svg>
