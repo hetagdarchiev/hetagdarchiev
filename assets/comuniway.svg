@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img">
+  <title>Forum</title>
+  <defs>
+    <linearGradient id="bg" x2="0.85" y2="1">
+      <stop stop-color="#213855"/>
+      <stop offset="1" stop-color="#0e1725"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="47" height="47" rx="13" fill="url(#bg)" stroke="#324960"/>
+  <g stroke="#a9d8fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M22 30v.5a3 3 0 0 0 3 3h6l4.5 3V33a3.5 3.5 0 0 0 2-3.2v-6a3 3 0 0 0-3-3H33" stroke="#ffc283"/>
+    <path d="M16 13h10a5 5 0 0 1 5 5v5a5 5 0 0 1-5 5h-7l-6 4v-5a5 5 0 0 1-2-4v-5a5 5 0 0 1 5-5Z"/>
+    <path d="M16.8 20.5h.2m4 0h.2m4 0h.2" stroke-width="2.6"/>
+  </g>
+</svg>

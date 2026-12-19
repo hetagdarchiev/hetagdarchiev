@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="36" viewBox="0 0 114 36" role="img">
+  <title>Activity</title>
+  <rect x=".5" y=".5" width="113" height="35" rx="9" stroke="#34475c" fill="#131e2c"/>
+  <g transform="translate(20 9) scale(.75)" fill="none" stroke="#a5d9fa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#ffc283" stroke-width="2.2" d="M2 12.5h4.5L10 3l4 18 3.5-8.5H22"/>
+  </g>
+  <text x="45" y="22.8" fill="#eff5fc" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">Activity</text>
+</svg>
