@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="131" viewBox="0 0 400 131" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+  <title>Community forum with Markdown posts and activity analytics.</title>
+<defs>
+ <clipPath id="frame"><rect x="0" y="0" width="400" height="131" rx="13" fill="#fff" /></clipPath>
+ <linearGradient id="sky" x2="1" y2=".24"><stop stop-color="#0e1a2c"/><stop offset=".50" stop-color="#13243c"/><stop offset=".82" stop-color="#223d63"/><stop offset="1" stop-color="#142440"/></linearGradient>
+ <linearGradient id="ice" x1="0" x2="0.75" y1="0" y2="1"><stop stop-color="#f4f9ff"/><stop offset=".58" stop-color="#a2c6fc"/><stop offset="1" stop-color="#6f95ce"/></linearGradient><linearGradient id="copper" x1="0" x2="0.75" y1="0" y2="1"><stop stop-color="#ffe1c1"/><stop offset=".58" stop-color="#ffaf92"/><stop offset="1" stop-color="#d77476"/></linearGradient><linearGradient id="glass" x1="0" x2="0.75" y1="0" y2="1"><stop stop-color="#5076a9"/><stop offset=".58" stop-color="#253d68"/><stop offset="1" stop-color="#1b2b4d"/></linearGradient><linearGradient id="edge" x1="0" x2="0.75" y1="0" y2="1"><stop stop-color="#9dc6ff"/><stop offset=".58" stop-color="#6797d0"/><stop offset="1" stop-color="#324c77"/></linearGradient><linearGradient id="flat" x1="0" x2="0.75" y1="0" y2="1"><stop stop-color="#0f203c"/><stop offset="1" stop-color="#223c60"/></linearGradient><linearGradient id="tile" x1="0" x2="0.75" y1="0" y2="1"><stop stop-color="#b7ddff"/><stop offset=".58" stop-color="#b4b1dd"/><stop offset="1" stop-color="#ffb18e"/></linearGradient>
+ </defs>
+ <g clip-path="url(#frame)">
+ <rect x="0" y="0" width="400" height="131" rx="13" fill="url(#sky)" />
+ <g transform="translate(260 0) scale(0.61 1.1101694915254237)" fill="none" stroke="#9ebfe7" stroke-width=".85" stroke-opacity=".125"><path d="M-65 169 C46 105 78 200 135 125 S233 136 268 89 S354 73 403 -4"/><path d="M-65 161.6 C46 97.6 78 190.6 135 118.6 S233 128.6 268 82.6 S354 65.6 403 -11.400000000000006"/><path d="M-65 154.2 C46 90.19999999999999 78 181.2 135 112.19999999999999 S233 121.19999999999999 268 76.19999999999999 S354 58.19999999999999 403 -18.80000000000001"/><path d="M-65 146.8 C46 82.8 78 171.8 135 105.8 S233 113.8 268 69.8 S354 50.8 403 -26.200000000000003"/><path d="M-65 139.4 C46 75.4 78 162.4 135 99.4 S233 106.4 268 63.400000000000006 S354 43.400000000000006 403 -33.599999999999994"/><path d="M-65 132 C46 68 78 153 135 93 S233 99 268 57 S354 36 403 -41"/><path d="M-65 124.6 C46 60.599999999999994 78 143.6 135 86.6 S233 91.6 268 50.599999999999994 S354 28.599999999999994 403 -48.400000000000006"/><path d="M-65 117.19999999999999 C46 53.19999999999999 78 134.2 135 80.19999999999999 S233 84.19999999999999 268 44.19999999999999 S354 21.19999999999999 403 -55.80000000000001"/><path d="M-65 109.8 C46 45.8 78 124.80000000000001 135 73.8 S233 76.8 268 37.8 S354 13.799999999999997 403 -63.2"/><path d="M-65 102.39999999999999 C46 38.39999999999999 78 115.39999999999998 135 67.39999999999999 S233 69.39999999999999 268 31.39999999999999 S354 6.3999999999999915 403 -70.60000000000001"/><path d="M-65 95 C46 31 78 106 135 61 S233 62 268 25 S354 -1 403 -78"/><path d="M-65 87.6 C46 23.599999999999994 78 96.6 135 54.599999999999994 S233 54.599999999999994 268 18.599999999999994 S354 -8.400000000000006 403 -85.4"/><path d="M-65 80.19999999999999 C46 16.19999999999999 78 87.19999999999999 135 48.19999999999999 S233 47.19999999999999 268 12.199999999999989 S354 -15.800000000000011 403 -92.80000000000001"/><path d="M-65 72.8 C46 8.799999999999997 78 77.8 135 41.8 S233 39.8 268 5.799999999999997 S354 -23.200000000000003 403 -100.2"/></g>
+ <g transform="translate(282 47) scale(0.6)">
+ <circle cx="-16" cy="47" r="2" fill="#fec39a" /><circle cx="193" cy="17" r="1.8" fill="#fed3b9" /><circle cx="-28" cy="58" r="1" fill="#accaff" /><circle cx="179" cy="12" r="1.2" fill="#d6ecfd" /><circle cx="120" cy="84" r="1.25" fill="#d6ecfd" />
+ <g transform="translate(0 1)">
+ <g transform="translate(83 31) rotate(7 42 23)">
+ <path d="M12 5h64q13 0 13 13v13q0 12-10 13l1 12-17-12H12Q0 44 0 32V17Q0 5 12 5" fill="#803e4c"/>
+ <path d="M12 0h64q13 0 13 13v13q0 12-10 13l1 12-17-12H12Q0 39 0 27V12Q0 0 12 0" fill="url(#copper)" stroke="#ffdfc6"/>
+ <path d="M46 15L74 15" fill="none" stroke="#703745" stroke-width="3" stroke-linecap="round"/><path d="M46 24L64 24" fill="none" stroke="#854352" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g transform="rotate(-5 67 34)">
+ <path d="M14 7h94q14 0 14 14v23q0 14-14 14H43L19 74l2-16h-7Q0 58 0 44V21Q0 7 14 7" fill="#132443" stroke="#5884bc"/>
+ <path d="M14 1h94q14 0 14 14v23q0 14-14 14H43L19 68l2-16h-7Q0 52 0 38V15Q0 1 14 1" fill="url(#glass)" stroke="#8ab6ea" stroke-width="1.5"/>
+ <circle cx="27" cy="26" r="12" fill="url(#ice)" /><circle cx="27" cy="23" r="3.8" fill="#315080" /><path fill="#315080" d="M19.5 32q7.5-12 15 0-7.5 8-15 0"/>
+ <path d="M51 20L102 20" fill="none" stroke="#ebf3ff" stroke-width="4.4" stroke-linecap="round"/><path d="M51 32L84 32" fill="none" stroke="#95b3dd" stroke-width="3.6" stroke-linecap="round"/>
+ </g>
+ </g>
+ </g>
+ </g>
+ <rect x="0.7" y="0.7" width="398.6" height="129.6" rx="12.5" fill="none" stroke="#385073" stroke-width="1.2"/>
+ <text x="18" y="36" font-size="26" fill="#f5f8ff" font-weight="700" letter-spacing="-.45">Comuniway</text><text x="18" y="64" font-size="19" fill="#bdcde4" font-weight="400" >Post in Markdown.</text><text x="18" y="86" font-size="19" fill="#bdcde4" font-weight="400" >Track forum activity.</text><text x="18" y="114" font-size="16.5" fill="#a5cbfa" font-weight="400" >Go · Next.js · PostgreSQL</text><g transform="translate(363 18) scale(0.94)" fill="none" stroke="#ffb493" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"><path d="M1 14 14 1M2 1h12v12"/></g>
+</svg>
